@@ -1,43 +1,49 @@
-// Catálogo publicado. Para usar MP3, cambia tipo a "mp3" y fuente a "audio/archivo.mp3".
+// Catálogo híbrido: tipo youtube o mp3; fuente: enlace o archivo.
 window.GRAMOLA_CATALOGO = {
   "nombre": "La gramola de las canciones de nuestra historia",
-  "subtitulo": "Seis canciones. Una historia.",
+  "subtitulo": "Siete canciones. Una historia.",
   "canciones": [
     {
-      "titulo": "Clocks",
-      "artista": "Coldplay",
+      "titulo": "Canción 1",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/PFW2uSCZ0uE"
     },
     {
-      "titulo": "A Sky Full of Stars",
-      "artista": "Coldplay",
+      "titulo": "Canción 2",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/yaOPMLfitMc"
     },
     {
-      "titulo": "Bachata en Fukuoka",
-      "artista": "Juan Luis Guerra",
+      "titulo": "Canción 3",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/_4NBD3SqBwg"
     },
     {
-      "titulo": "Baby Shark Dance",
-      "artista": "Pinkfong",
+      "titulo": "Canción 4",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/1m8IyfG925Q"
     },
     {
-      "titulo": "Titanium / Pavane",
-      "artista": "The Piano Guys",
+      "titulo": "Canción 5",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/fz4MzJTeL0c"
     },
     {
-      "titulo": "Claro de luna (Clair de lune)",
-      "artista": "Claude Debussy",
+      "titulo": "Canción 6",
+      "artista": "",
       "tipo": "youtube",
       "fuente": "https://youtu.be/X-Xxqt6Xdio"
+    },
+    {
+      "titulo": "Canción 7",
+      "artista": "",
+      "tipo": "mp3",
+      "fuente": "audio/cancion-07.mp3"
     }
   ]
 };
